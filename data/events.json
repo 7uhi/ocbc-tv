@@ -1,62 +1,8 @@
 {
-  "scrapedAt": "2026-11-30T03:58:35.632Z",
+  "scrapedAt": "2026-12-01T00:57:30.098Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-11-29",
-      "events": [
-        {
-          "title": "Soka2030 Daimoku at OCBC",
-          "room": "Main Auditorium",
-          "time": "8a",
-          "timeRange": "8a-9a",
-          "allDay": false
-        },
-        {
-          "title": "LH Chapter MD Meeting",
-          "room": "Gohonzon Room B",
-          "time": "9a",
-          "timeRange": "9a-10a",
-          "allDay": false
-        },
-        {
-          "title": "Open for Chanting",
-          "room": "Gohonzon Room D",
-          "time": "9a",
-          "timeRange": "9a-3p",
-          "allDay": false
-        },
-        {
-          "title": "Soka2030 In person encouragement",
-          "room": "Main Auditorium",
-          "time": "9a",
-          "timeRange": null,
-          "allDay": false
-        },
-        {
-          "title": "Laguna Hills District November General Meeting",
-          "room": "Main Auditorium",
-          "time": "10a",
-          "timeRange": "10a-11:30a",
-          "allDay": false
-        },
-        {
-          "title": "NIR Sophia",
-          "room": "Gohonzon Room B",
-          "time": "10a",
-          "timeRange": "10a-11a",
-          "allDay": false
-        },
-        {
-          "title": "SBK Chapter Sophia Group",
-          "room": "Gohonzon Room C",
-          "time": "10a",
-          "timeRange": "10a-11a",
-          "allDay": false
-        }
-      ]
-    },
     {
       "date": "2026-11-30",
       "events": []
@@ -117,6 +63,13 @@
           "time": "7p",
           "timeRange": "7p-8p",
           "allDay": false
+        },
+        {
+          "title": "South Aliso Viejo Chapter Intro Mtg",
+          "room": "Gohonzon Room C",
+          "time": "7p",
+          "timeRange": "7p-8p",
+          "allDay": false
         }
       ]
     },
@@ -174,6 +127,13 @@
           "time": null,
           "timeRange": null,
           "allDay": true
+        },
+        {
+          "title": "Laguna Hills AVDG",
+          "room": "Gohonzon Room B",
+          "time": "9a",
+          "timeRange": "9a-10a",
+          "allDay": false
         },
         {
           "title": "NAV chapter AVDG TOSO",
@@ -306,6 +266,13 @@
           "time": "7p",
           "timeRange": "7p-8p",
           "allDay": false
+        },
+        {
+          "title": "South Aliso Viejo Chapter Study Review",
+          "room": "Gohonzon Room C",
+          "time": "7p",
+          "timeRange": "7p-8p",
+          "allDay": false
         }
       ]
     },
@@ -379,6 +346,20 @@
           "allDay": false
         },
         {
+          "title": "Goldenrain District Meeting",
+          "room": "Gohonzon Room A",
+          "time": "10a",
+          "timeRange": "10a-11a",
+          "allDay": false
+        },
+        {
+          "title": "Goldenrain District Meeting",
+          "room": "Gohonzon Room A",
+          "time": "10a",
+          "timeRange": "10a-11a",
+          "allDay": false
+        },
+        {
           "title": "NAV chapter intro meeting",
           "room": "Gohonzon Room C",
           "time": "10a",
@@ -411,6 +392,109 @@
           "room": "Gohonzon Room B",
           "time": "1p",
           "timeRange": "1p-2p",
+          "allDay": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "events": [
+        {
+          "title": "Discussion Meeting Week",
+          "room": "",
+          "time": null,
+          "timeRange": null,
+          "allDay": true
+        },
+        {
+          "title": "Soka2030 Daimoku at OCBC",
+          "room": "Main Auditorium",
+          "time": "8a",
+          "timeRange": "8a-9a",
+          "allDay": false
+        },
+        {
+          "title": "Open for Chanting",
+          "room": "Gohonzon Room D",
+          "time": "9a",
+          "timeRange": "9a-10a",
+          "allDay": false
+        },
+        {
+          "title": "Soka2030 In person encouragement",
+          "room": "Main Auditorium",
+          "time": "9a",
+          "timeRange": null,
+          "allDay": false
+        },
+        {
+          "title": "Soka Family Day (starts at 11am)",
+          "room": "Main Auditorium",
+          "time": "10:30a",
+          "timeRange": "10:30a-12:30p",
+          "allDay": false
+        },
+        {
+          "title": "Soka Family Day Breakouts (starts at 11am)",
+          "room": "Gohonzon Room A",
+          "time": "10:30a",
+          "timeRange": "10:30a-12:30p",
+          "allDay": false
+        },
+        {
+          "title": "Soka Family Day Breakouts (starts at 11am)",
+          "room": "Gohonzon Room B",
+          "time": "10:30a",
+          "timeRange": "10:30a-12:30p",
+          "allDay": false
+        },
+        {
+          "title": "Soka Family Day Breakouts (starts at 11am)",
+          "room": "Gohonzon Room C",
+          "time": "10:30a",
+          "timeRange": "10:30a-12:30p",
+          "allDay": false
+        },
+        {
+          "title": "Soka Family Day Breakouts (starts at 11am)",
+          "room": "Gohonzon Room D",
+          "time": "10:30a",
+          "timeRange": "10:30a-12:30p",
+          "allDay": false
+        },
+        {
+          "title": "Open for Chanting",
+          "room": "Gohonzon Room D",
+          "time": "12:30p",
+          "timeRange": "12:30p-3p",
+          "allDay": false
+        },
+        {
+          "title": "La Paz Dustrict Meeting",
+          "room": "Gohonzon Room A",
+          "time": "1p",
+          "timeRange": "1p-2p",
+          "allDay": false
+        },
+        {
+          "title": "Serrano District Meeting",
+          "room": "Gohonzon Room B",
+          "time": "1p",
+          "timeRange": "1p-2p",
+          "allDay": false
+        },
+        {
+          "title": "La Paz District Meeting",
+          "room": "Gohonzon Room A",
+          "time": "2p",
+          "timeRange": "2p-3p",
+          "allDay": false
+        },
+        {
+          "title": "Serrano District Meeting",
+          "room": "Gohonzon Room B",
+          "time": "2p",
+          "timeRange": "2p-3p",
           "allDay": false
         }
       ]
