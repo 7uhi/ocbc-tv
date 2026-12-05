@@ -1,20 +1,8 @@
 {
-  "scrapedAt": "2026-12-05T04:05:14.095Z",
+  "scrapedAt": "2026-12-05T19:51:18.154Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-04",
-      "events": [
-        {
-          "title": "Home Visit Week/Member Care Meetings",
-          "room": "",
-          "time": null,
-          "timeRange": null,
-          "allDay": true
-        }
-      ]
-    },
     {
       "date": "2026-12-05",
       "events": [
@@ -404,6 +392,10 @@
     },
     {
       "date": "2026-12-17",
+      "events": []
+    },
+    {
+      "date": "2026-12-18",
       "events": []
     }
   ]
