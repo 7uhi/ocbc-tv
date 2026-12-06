@@ -1,90 +1,8 @@
 {
-  "scrapedAt": "2026-12-06T03:42:00.219Z",
+  "scrapedAt": "2026-12-06T19:51:20.026Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-05",
-      "events": [
-        {
-          "title": "Home Visit Week/Member Care Meetings",
-          "room": "",
-          "time": null,
-          "timeRange": null,
-          "allDay": true
-        },
-        {
-          "title": "Laguna Hills AVDG",
-          "room": "Gohonzon Room B",
-          "time": "9a",
-          "timeRange": "9a-10a",
-          "allDay": false
-        },
-        {
-          "title": "NAV chapter AVDG TOSO",
-          "room": "Gohonzon Room C",
-          "time": "9a",
-          "timeRange": "9a-10a",
-          "allDay": false
-        },
-        {
-          "title": "Open for Chanting",
-          "room": "Gohonzon Room D",
-          "time": "9a",
-          "timeRange": "9a-3p",
-          "allDay": false
-        },
-        {
-          "title": "Region Youth Weekly Toso",
-          "room": "Gohonzon Room A",
-          "time": "9a",
-          "timeRange": "9a-10a",
-          "allDay": false
-        },
-        {
-          "title": "Youth Toso",
-          "room": "Main Auditorium",
-          "time": "9a",
-          "timeRange": "9a-10a",
-          "allDay": false
-        },
-        {
-          "title": "Ikeda Wisdom Academy",
-          "room": "Main Auditorium",
-          "time": "10a",
-          "timeRange": "10a-11a",
-          "allDay": false
-        },
-        {
-          "title": "NAV chapter AVDG study & discussion",
-          "room": "Gohonzon Room C",
-          "time": "10a",
-          "timeRange": "10a-11a",
-          "allDay": false
-        },
-        {
-          "title": "North Aliso Viejo Chapter Kings of Soka Meeting",
-          "room": "Gohonzon Room B",
-          "time": "10a",
-          "timeRange": "10a-11a",
-          "allDay": false
-        },
-        {
-          "title": "NAV chapter leaders meeting",
-          "room": "Gohonzon Room C",
-          "time": "11a",
-          "timeRange": "11a-12p",
-          "allDay": false
-        },
-        {
-          "title": "Advanced Exam Prep Session 5",
-          "room": "Gohonzon Room A",
-          "time": "1p",
-          "timeRange": "1p-2p",
-          "allDay": false
-        }
-      ]
-    },
     {
       "date": "2026-12-06",
       "events": [
@@ -396,6 +314,10 @@
     },
     {
       "date": "2026-12-18",
+      "events": []
+    },
+    {
+      "date": "2026-12-19",
       "events": []
     }
   ]
