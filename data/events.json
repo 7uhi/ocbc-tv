@@ -1,20 +1,8 @@
 {
-  "scrapedAt": "2026-12-08T04:43:04.947Z",
+  "scrapedAt": "2026-12-08T08:01:53.677Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-07",
-      "events": [
-        {
-          "title": "Discussion Meeting Week",
-          "room": "",
-          "time": null,
-          "timeRange": null,
-          "allDay": true
-        }
-      ]
-    },
     {
       "date": "2026-12-08",
       "events": [
@@ -310,6 +298,10 @@
     },
     {
       "date": "2026-12-20",
+      "events": []
+    },
+    {
+      "date": "2026-12-21",
       "events": []
     }
   ]
