@@ -1,34 +1,8 @@
 {
-  "scrapedAt": "2026-12-09T07:29:48.300Z",
+  "scrapedAt": "2026-12-10T02:20:39.314Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-08",
-      "events": [
-        {
-          "title": "Discussion Meeting Week",
-          "room": "",
-          "time": null,
-          "timeRange": null,
-          "allDay": true
-        },
-        {
-          "title": "Open for Chanting",
-          "room": "Gohonzon Room A",
-          "time": "7p",
-          "timeRange": "7p-8p",
-          "allDay": false
-        },
-        {
-          "title": "SIR Chapter Intro to Buddhism Meeting",
-          "room": "Gohonzon Room C",
-          "time": "7p",
-          "timeRange": "7p-8p",
-          "allDay": false
-        }
-      ]
-    },
     {
       "date": "2026-12-09",
       "events": [
@@ -87,8 +61,15 @@
           "allDay": true
         },
         {
-          "title": "Open for Chanting",
+          "title": "Advanced Exam Review Session",
           "room": "Gohonzon Room A",
+          "time": "7p",
+          "timeRange": "7p-8p",
+          "allDay": false
+        },
+        {
+          "title": "Open for Chanting",
+          "room": "Gohonzon Room B",
           "time": "7p",
           "timeRange": "7p-8p",
           "allDay": false
@@ -185,13 +166,6 @@
           "room": "Gohonzon Room B",
           "time": "12p",
           "timeRange": "12p-1p",
-          "allDay": false
-        },
-        {
-          "title": "Serrano District Meeting",
-          "room": "Gohonzon Room B",
-          "time": "1p",
-          "timeRange": "1p-2p",
           "allDay": false
         }
       ]
@@ -295,6 +269,10 @@
     },
     {
       "date": "2026-12-21",
+      "events": []
+    },
+    {
+      "date": "2026-12-22",
       "events": []
     }
   ]
