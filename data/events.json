@@ -1,69 +1,8 @@
 {
-  "scrapedAt": "2026-12-14T05:58:45.919Z",
+  "scrapedAt": "2026-12-14T10:30:34.667Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-13",
-      "events": [
-        {
-          "title": "Discussion Meeting Week",
-          "room": "",
-          "time": null,
-          "timeRange": null,
-          "allDay": true
-        },
-        {
-          "title": "Soka2030 Daimoku at OCBC",
-          "room": "Main Auditorium",
-          "time": "8a",
-          "timeRange": "8a-9a",
-          "allDay": false
-        },
-        {
-          "title": "Open for Chanting",
-          "room": "Gohonzon Room D",
-          "time": "9a",
-          "timeRange": "9a-3p",
-          "allDay": false
-        },
-        {
-          "title": "Soka2030 In person encouragement",
-          "room": "Main Auditorium",
-          "time": "9a",
-          "timeRange": null,
-          "allDay": false
-        },
-        {
-          "title": "La Paz District Meeting",
-          "room": "Gohonzon Room B",
-          "time": "10a",
-          "timeRange": "10a-11a",
-          "allDay": false
-        },
-        {
-          "title": "La Paz District Meeting",
-          "room": "Gohonzon Room B",
-          "time": "11a",
-          "timeRange": "11a-12p",
-          "allDay": false
-        },
-        {
-          "title": "Serrano District Meeting",
-          "room": "Gohonzon Room B",
-          "time": "1p",
-          "timeRange": "1p-2p",
-          "allDay": false
-        },
-        {
-          "title": "Serrano District Meeting",
-          "room": "Gohonzon Room B",
-          "time": "2p",
-          "timeRange": "2p-3p",
-          "allDay": false
-        }
-      ]
-    },
     {
       "date": "2026-12-14",
       "events": [
@@ -122,6 +61,10 @@
     },
     {
       "date": "2026-12-26",
+      "events": []
+    },
+    {
+      "date": "2026-12-27",
       "events": []
     }
   ]
