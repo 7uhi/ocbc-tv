@@ -1,20 +1,8 @@
 {
-  "scrapedAt": "2026-12-14T10:30:34.667Z",
+  "scrapedAt": "2026-12-15T09:26:32.141Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-14",
-      "events": [
-        {
-          "title": "Last Day of Activities",
-          "room": "",
-          "time": null,
-          "timeRange": null,
-          "allDay": true
-        }
-      ]
-    },
     {
       "date": "2026-12-15",
       "events": []
@@ -65,6 +53,10 @@
     },
     {
       "date": "2026-12-27",
+      "events": []
+    },
+    {
+      "date": "2026-12-28",
       "events": []
     }
   ]
