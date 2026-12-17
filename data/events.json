@@ -1,12 +1,8 @@
 {
-  "scrapedAt": "2026-12-17T03:02:08.144Z",
+  "scrapedAt": "2026-12-17T17:38:07.436Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-16",
-      "events": []
-    },
     {
       "date": "2026-12-17",
       "events": []
@@ -57,6 +53,10 @@
     },
     {
       "date": "2026-12-29",
+      "events": []
+    },
+    {
+      "date": "2026-12-30",
       "events": []
     }
   ]
