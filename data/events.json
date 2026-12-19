@@ -1,12 +1,8 @@
 {
-  "scrapedAt": "2026-12-19T01:54:52.484Z",
+  "scrapedAt": "2026-12-19T16:29:44.777Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-18",
-      "events": []
-    },
     {
       "date": "2026-12-19",
       "events": []
@@ -58,6 +54,18 @@
     {
       "date": "2026-12-31",
       "events": []
+    },
+    {
+      "date": "2027-01-01",
+      "events": [
+        {
+          "title": "New Year's Gongyo",
+          "room": "Main Auditorium",
+          "time": null,
+          "timeRange": null,
+          "allDay": true
+        }
+      ]
     }
   ]
 }
