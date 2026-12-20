@@ -1,12 +1,8 @@
 {
-  "scrapedAt": "2026-12-20T01:41:56.958Z",
+  "scrapedAt": "2026-12-20T16:47:31.800Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-19",
-      "events": []
-    },
     {
       "date": "2026-12-20",
       "events": []
@@ -64,6 +60,18 @@
           "time": null,
           "timeRange": null,
           "allDay": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "events": [
+        {
+          "title": "America Victory Daimoku Group Toso (Region host) followed by encouragement",
+          "room": "Main Auditorium",
+          "time": "9a",
+          "timeRange": "9a-10:20a",
+          "allDay": false
         }
       ]
     }
