@@ -1,12 +1,8 @@
 {
-  "scrapedAt": "2026-12-25T02:54:45.661Z",
+  "scrapedAt": "2026-12-25T18:18:07.043Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-24",
-      "events": []
-    },
     {
       "date": "2026-12-25",
       "events": []
@@ -74,6 +70,18 @@
     {
       "date": "2027-01-06",
       "events": []
+    },
+    {
+      "date": "2027-01-07",
+      "events": [
+        {
+          "title": "REC (6:30 Daimoku, 7pm Meeting)",
+          "room": "Main Auditorium",
+          "time": "6:30p",
+          "timeRange": "6:30p-8p",
+          "allDay": false
+        }
+      ]
     }
   ]
 }
