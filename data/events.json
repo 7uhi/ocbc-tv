@@ -1,12 +1,8 @@
 {
-  "scrapedAt": "2026-12-26T02:46:45.337Z",
+  "scrapedAt": "2026-12-26T17:17:11.760Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-25",
-      "events": []
-    },
     {
       "date": "2026-12-26",
       "events": []
@@ -82,6 +78,10 @@
           "allDay": false
         }
       ]
+    },
+    {
+      "date": "2027-01-08",
+      "events": []
     }
   ]
 }
