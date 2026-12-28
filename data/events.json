@@ -1,12 +1,8 @@
 {
-  "scrapedAt": "2026-12-28T02:41:11.452Z",
+  "scrapedAt": "2026-12-28T21:57:30.332Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-27",
-      "events": []
-    },
     {
       "date": "2026-12-28",
       "events": []
@@ -82,6 +78,32 @@
     {
       "date": "2027-01-09",
       "events": []
+    },
+    {
+      "date": "2027-01-10",
+      "events": [
+        {
+          "title": "Soka2030 Daimoku at OCBC",
+          "room": "Main Auditorium",
+          "time": "8a",
+          "timeRange": "8a-9a",
+          "allDay": false
+        },
+        {
+          "title": "Soka2030 In person encouragement",
+          "room": "Main Auditorium",
+          "time": "9a",
+          "timeRange": null,
+          "allDay": false
+        },
+        {
+          "title": "La Paz District Chanting",
+          "room": "Gohonzon Room B",
+          "time": "10a",
+          "timeRange": "10a-11a",
+          "allDay": false
+        }
+      ]
     }
   ]
 }
