@@ -1,12 +1,8 @@
 {
-  "scrapedAt": "2026-12-30T03:16:17.740Z",
+  "scrapedAt": "2026-12-30T19:00:29.133Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-29",
-      "events": []
-    },
     {
       "date": "2026-12-30",
       "events": []
@@ -207,6 +203,25 @@
           "time": null,
           "timeRange": null,
           "allDay": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "events": [
+        {
+          "title": "Home Visit Week (Sun-Sat)",
+          "room": "",
+          "time": null,
+          "timeRange": null,
+          "allDay": true
+        },
+        {
+          "title": "Open for Chanting",
+          "room": "Gohonzon Room D",
+          "time": "7p",
+          "timeRange": "7p-8p",
+          "allDay": false
         }
       ]
     }
