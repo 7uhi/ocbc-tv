@@ -1,12 +1,8 @@
 {
-  "scrapedAt": "2026-12-31T03:26:12.408Z",
+  "scrapedAt": "2026-12-31T19:29:44.796Z",
   "timezone": "America/Los_Angeles",
   "source": "https://www.keepandshare.com/calendar25/show.php?i=2694020",
   "days": [
-    {
-      "date": "2026-12-30",
-      "events": []
-    },
     {
       "date": "2026-12-31",
       "events": []
@@ -31,6 +27,13 @@
           "room": "Gohonzon Room D",
           "time": "9a",
           "timeRange": "9a-3p",
+          "allDay": false
+        },
+        {
+          "title": "WD Daimoku Toso to Commemorate Sensei’s 99th Birthday and Kick Off the Year of 2027",
+          "room": "Main Auditorium",
+          "time": "9a",
+          "timeRange": "9a-10:30a",
           "allDay": false
         }
       ]
@@ -215,6 +218,32 @@
           "time": null,
           "timeRange": null,
           "allDay": true
+        },
+        {
+          "title": "Open for Chanting",
+          "room": "Gohonzon Room D",
+          "time": "7p",
+          "timeRange": "7p-8p",
+          "allDay": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "events": [
+        {
+          "title": "Home Visit Week (Sun-Sat)",
+          "room": "",
+          "time": null,
+          "timeRange": null,
+          "allDay": true
+        },
+        {
+          "title": "Foothill Trabuco chanting and study",
+          "room": "Conference Room",
+          "time": "7p",
+          "timeRange": "7p-8p",
+          "allDay": false
         },
         {
           "title": "Open for Chanting",
